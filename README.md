@@ -10,7 +10,7 @@
 
 Time Series Forecasting with Machine Learning
 
-[Competition Link](https://www.kaggle.com/competitions/demand-forecasting-kernels-only) | [My Kaggle Profile](https://www.kaggle.com/yourusername)
+[Competition Link](https://www.kaggle.com/competitions/demand-forecasting-kernels-only) | [My Kaggle Profile](https://www.kaggle.com/BugraOzturk-ie)
 
 </div>
 
@@ -183,11 +183,9 @@ This project is for educational purposes. The dataset and competition are provid
 
 ## 📞 Contact
 
-**Your Name** - [@your-twitter](https://twitter.com/yourusername) - your.email@example.com
+**Buğra ÖZTÜRK**  - bugraozturk.ie@gmail.com
 
-Kaggle Profile: [Your Kaggle Profile](https://www.kaggle.com/yourusername)
-
-Project Link: [https://github.com/yourusername/store-demand-forecasting](https://github.com/yourusername/store-demand-forecasting)
+Project Link: [https://github.com/BugraOzturk-ie/store-demand-forecasting](https://github.com/BugraOzturk-ie/store-demand-forecasting)
 
 ---
 
